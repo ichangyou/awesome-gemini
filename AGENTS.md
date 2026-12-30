@@ -43,13 +43,13 @@ After any edit to a README, run:
 
 It extracts every URL from both READMEs and reports non-200 responses. Paste the real output when reporting completion — do not summarize it.
 
-## Weekly update workflow
+## List update workflow
 
-The maintenance process lives in [OPERATIONS.md](OPERATIONS.md). The short version: `INBOX.md` accumulates candidates during the week; on Sunday they are filtered against the bar in [CONTRIBUTING.md](CONTRIBUTING.md), written into both READMEs, and recorded in [CHANGELOG.md](CHANGELOG.md).
+The maintenance process lives in [OPERATIONS.md](OPERATIONS.md). The short version: `INBOX.md` accumulates candidates as they come up. When updating the list, candidates are filtered against the bar in [CONTRIBUTING.md](CONTRIBUTING.md), written into both READMEs, and recorded in [CHANGELOG.md](CHANGELOG.md).
 
 `INBOX.md` is gitignored — it is the maintainer's local scratchpad and will not exist in a fresh clone. If it is missing, that is expected, not an error. Never commit it, and never reconstruct it from the changelog.
 
-When asked to "do the weekly update," follow that SOP rather than improvising.
+When asked to update the list, follow that SOP rather than improvising.
 
 ## What not to do
 

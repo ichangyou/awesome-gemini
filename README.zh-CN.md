@@ -8,7 +8,7 @@
 
 Gemini CLI 文档写明：2026-06-18 起，非付费和 Google One 用户被转到 [Antigravity CLI](https://antigravity.google/product/antigravity-cli/)，而且 Gemini CLI 没有为 Gemini 4 Neon 做优化。这些限制留在清单里，不改写成「都支持」。
 
-**这份清单和别的不一样在哪：**每周更新，条目保持存活。链接死了就删，不做归档。分区没用了就砍掉。维护约定见 [OPERATIONS.md](OPERATIONS.md)。
+**这份清单和别的不一样在哪：**清单不定期更新。链接死了就删，不做归档。分区没用了就砍掉。维护约定见 [OPERATIONS.md](OPERATIONS.md)。
 
 **标记说明：**`(Official)` Google 官方 · `(Chinese)` 中文资源 · `(Paid)` 付费或 freemium · 其余为社区/开源项目。
 
@@ -126,7 +126,7 @@ Gemini CLI 文档写明：2026-06-18 起，非付费和 Google One 用户被转�
 
 欢迎 PR，先读 [CONTRIBUTING.md](CONTRIBUTING.md)——收录标准比「这是个和 Gemini 有关的链接」要严。
 
-每周变更记录在 [CHANGELOG.md](CHANGELOG.md)。
+变更记录见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 许可
 

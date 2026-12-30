@@ -8,7 +8,7 @@
 
 Gemini CLI's docs say unpaid and Google One users were moved to [Antigravity CLI](https://antigravity.google/product/antigravity-cli/) on 2026-06-18, and that Gemini CLI has not been optimized for Gemini 4 Neon. Those limits stay in this list. They are not smoothed over.
 
-**What makes this list different:** it is updated every week, and entries are kept alive. Dead links get removed, not archived. If a section stops being useful, it gets deleted. See [OPERATIONS.md](OPERATIONS.md) for the maintenance contract.
+**What makes this list different:** we update the list as needed, with no fixed schedule. Dead links get removed, not archived. If a section stops being useful, it gets deleted. See [OPERATIONS.md](OPERATIONS.md) for the maintenance contract.
 
 **Legend:** `(Official)` by Google · `(Chinese)` Chinese-language resource · `(Paid)` paid or freemium · everything else is community/open source.
 
@@ -126,7 +126,7 @@ Gemini CLI's docs say unpaid and Google One users were moved to [Antigravity CLI
 
 Pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first — the quality bar is stricter than "it's a link about Gemini."
 
-Weekly changes are recorded in [CHANGELOG.md](CHANGELOG.md).
+Changes are recorded in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

@@ -1,8 +1,8 @@
 # Changelog
 
-Weekly updates to this list. Newest first.
+Updates to this list. Newest first.
 
-Format: additions grouped by section, then removals/fixes, then one line on what was learned that week.
+Format: additions grouped by section, then removals/fixes, then one line on what was learned.
 
 ---
 
